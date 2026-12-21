@@ -1,6 +1,6 @@
-# SideKick
-
-> **Never handle a call alone.**
+<div align="center">
+  <img src="./client/public/images/side-kick-logo.png" alt="SideKick - Never handle a call alone." width="900">
+</div>
 
 SideKick is a planned multi-tenant employee community and live-call support platform for call centers. It brings a company's agents and managers into one workspace for real-time help, shared policy knowledge, and team recognition.
 
